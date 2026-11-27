@@ -71,7 +71,7 @@ function DashboardShell() {
           onToggleSidebar={() => setSidebarCollapsed((c) => !c)}
           sidebarCollapsed={sidebarCollapsed}
         />
-        <main className="flex-1 p-4 sm:p-6 lg:p-7 max-w-[1600px] w-full mx-auto">
+        <main className="flex-1 pl-2 pr-3 py-3 sm:pl-2.5 sm:pr-4 sm:py-3.5 lg:pl-3 lg:pr-4 lg:py-4 w-full">
           {renderPage()}
         </main>
       </div>

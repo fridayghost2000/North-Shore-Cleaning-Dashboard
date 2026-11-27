@@ -34,7 +34,7 @@ export function Header({ onOpenMobileMenu, onToggleSidebar, sidebarCollapsed }: 
   }, []);
 
   return (
-    <header className="sticky top-0 z-30 h-16 bg-white/95 backdrop-blur border-b border-slate-200/80 px-4 sm:px-6 flex items-center justify-between gap-4">
+    <header className="sticky top-0 z-30 h-14 bg-white/95 backdrop-blur border-b border-slate-200/80 pl-2 pr-3 sm:pl-2.5 sm:pr-4 lg:pl-3 lg:pr-4 flex items-center justify-between gap-4">
       <div className="flex items-center gap-2 sm:gap-3">
         <button
           onClick={onOpenMobileMenu}
